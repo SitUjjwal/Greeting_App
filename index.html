@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Greeting App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="animation-layer" aria-hidden="true"></div>
+    <main class="app" role="main">
+      <div class="card">
+        <header class="card__header">
+          <span class="card__emoji" aria-hidden="true">👋</span>
+          <h1 class="card__title">Welcome</h1>
+          <p class="card__subtitle">Share your name and get a warm hello</p>
+        </header>
+
+        <form id="greet-form" class="greet-form" novalidate>
+          <label for="name-input" class="greet-form__label">Enter Your Name</label>
+          <input
+            id="name-input"
+            class="greet-form__input"
+            type="text"
+            placeholder="Type your name here"
+            autocomplete="name"
+            maxlength="80"
+          />
+          <button type="submit" id="greet-btn" class="greet-form__button">Greet</button>
+        </form>
+
+        <output id="greeting-output" class="greeting-output" for="name-input" aria-live="polite"></output>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
